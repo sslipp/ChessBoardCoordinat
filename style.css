@@ -1,0 +1,8 @@
+.coordinate-overlay {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    top: 5px;
+    left: 5px;
+    pointer-events: none;
+}

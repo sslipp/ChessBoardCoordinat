@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "Chess Coordinates Overlay",
+    "version": "1.0",
+    "description": "Adds coordinates to each square on the Chess.com board.",
+    "permissions": ["activeTab"],
+    "host_permissions": ["https://www.chess.com/*"],
+    "content_scripts": [
+      {
+        "matches": ["https://www.chess.com/*"],
+        "js": ["content.js"],
+        "css": ["style.css"]
+      }
+    ]
+  }
+  
